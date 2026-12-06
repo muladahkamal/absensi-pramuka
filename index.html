@@ -43,7 +43,7 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px;
 @media print{.side,.top .btn,.noprint{display:none!important}main{margin:0}}
 </style></head><body><div id="app"></div><div id="toast"></div><div id="pop" onclick="closePop()"></div>
 <script>
-const SB='https://vomjititinutekywteyo.supabase.co/rest/v1/kv',PK='sb_publishable_BmTttkSE0j-anjHVklMilA_T8QEuNoH';
+const SB='https://toqlkusujvfopzrmehdo.supabase.co/rest/v1/kv',PK='sb_publishable_0V8oYpOf_iDAa7Z3JQRNlQ_bwSlvG4x';
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let db=null,user=null,view='dash',q='',pg=0,fs='',scn=null,lock=false,sesId=null,busy=false,sdId=null,htab='rekap',rq='',pt;
 async function api(p,o){o=o||{};const r=await fetch(SB+p,{method:o.method||'GET',body:o.body,headers:Object.assign({apikey:PK,'Content-Type':'application/json'},o.headers||{})});if(!r.ok){const e=new Error('HTTP '+r.status);e.status=r.status;throw e}const t=await r.text();return t?JSON.parse(t):null}
